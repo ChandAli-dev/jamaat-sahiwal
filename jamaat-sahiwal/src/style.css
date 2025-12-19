@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+.font-jameel, body {
+  font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif !important;
+}
+
+
+.article-body p {
+  line-height: 2 !important; 
+  margin-bottom: 2rem;
+  text-align: justify;
+  @apply text-2xl md:text-3xl text-gray-700;
+}
+
+
+#scroll-progress {
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 6px;
+  background: #15803d;
+  z-index: 9999;
+  width: 0%;
+}
